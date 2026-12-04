@@ -1,0 +1,160 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@layer base {
+  html,
+  body {
+    @apply text-gray-100;
+    background: transparent;
+  }
+}
+
+@layer components {
+  /* Uiverse.io by SouravBandyopadhyay — site-wide cards */
+  .card {
+    display: block;
+    position: relative;
+    z-index: 0;
+    overflow: hidden;
+    border: none;
+    border-radius: 10px;
+    padding: 2em 1.2em;
+    margin: 0;
+    text-decoration: none;
+    background: linear-gradient(to bottom, #c3e6ec, #a7d1d9);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+    transition: box-shadow 0.35s ease;
+    color: #262626;
+  }
+
+  .card:hover {
+    box-shadow: 0 8px 24px rgba(56, 76, 108, 0.35);
+  }
+
+  .card::before {
+    content: '';
+    position: absolute;
+    z-index: 0;
+    top: -16px;
+    right: -16px;
+    width: 32px;
+    height: 32px;
+    border-radius: 32px;
+    background: linear-gradient(135deg, #364a60, #384c6c);
+    transform: scale(1);
+    transform-origin: 50% 50%;
+    transition: transform 0.35s ease-out;
+  }
+
+  .card:hover::before {
+    transform: scale(28);
+  }
+
+  .card::after {
+    content: '→';
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 2;
+    width: 2em;
+    height: 2em;
+    overflow: hidden;
+    border-radius: 0 4px 0 32px;
+    background: linear-gradient(135deg, #6293c8, #384c6c);
+    color: #fff;
+    font-family: Courier, monospace;
+    font-size: 1.1em;
+    line-height: 1;
+    margin-top: -4px;
+    margin-right: -4px;
+    pointer-events: none;
+  }
+
+  .card > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  .card-title,
+  .card h1,
+  .card h2,
+  .card h3 {
+    color: #262626;
+    font-size: 1.5em;
+    line-height: normal;
+    font-weight: 700;
+    margin-bottom: 0.5em;
+    transition: color 0.5s ease-out;
+  }
+
+  .small-desc,
+  .card p {
+    font-size: 1em;
+    font-weight: 400;
+    line-height: 1.5em;
+    color: #452c2c;
+    transition: color 0.5s ease-out;
+  }
+
+  .card:hover .card-title,
+  .card:hover h1,
+  .card:hover h2,
+  .card:hover h3 {
+    color: #fff;
+  }
+
+  .card:hover .small-desc,
+  .card:hover p {
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  /* Skeleton / plain cards — no hover animation */
+  .card.animate-pulse::before,
+  .card.animate-pulse::after,
+  .card.card-plain::before,
+  .card.card-plain::after {
+    display: none;
+  }
+
+  .card.animate-pulse:hover::before,
+  .card.card-plain:hover::before {
+    transform: scale(1);
+  }
+
+  .card.animate-pulse,
+  .card.card-plain {
+    background: rgba(255, 255, 255, 0.92);
+  }
+
+  /* Keep form controls readable inside cards on hover */
+  .card:hover .input,
+  .card:hover input,
+  .card:hover select,
+  .card:hover textarea,
+  .card:hover label,
+  .card:hover button:not(.cta) {
+    color: inherit;
+  }
+
+  .card:hover .text-gray-500,
+  .card:hover .text-gray-600,
+  .card:hover .text-gray-700 {
+    color: rgba(255, 255, 255, 0.8) !important;
+  }
+
+  .card:hover svg:not(.badge svg) {
+    color: #fff !important;
+  }
+  .input {
+    @apply w-full rounded-lg border border-gray-300 bg-white px-4 py-2.5 text-sm focus:border-primary-500 focus:outline-none focus:ring-2 focus:ring-primary-500/20 dark:border-gray-700 dark:bg-gray-900 dark:text-white;
+  }
+  .badge {
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium;
+  }
+}

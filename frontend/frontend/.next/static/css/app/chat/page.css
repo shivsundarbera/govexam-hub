@@ -1,0 +1,492 @@
+/*!***********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./src/components/ChatGlowInput.module.css ***!
+  \***********************************************************************************************************************************************************************************************************************************************************************************/
+/* Uiverse.io by Lakshay-art — adapted for GovExam AI chat */
+.ChatGlowInput_wrapper__aJX1k {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 0.25rem 0;
+}
+
+.ChatGlowInput_grid__lXrQO {
+  height: 100%;
+  width: 100%;
+  min-height: 120px;
+  background-image: linear-gradient(to right, #0f0f10 1px, transparent 1px),
+    linear-gradient(to bottom, #0f0f10 1px, transparent 1px);
+  background-size: 1rem 1rem;
+  background-position: center center;
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  filter: blur(1px);
+  border-radius: 12px;
+  pointer-events: none;
+}
+
+.ChatGlowInput_main__d1Ubs {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  z-index: 1;
+}
+
+.ChatGlowInput_white__H8jES,
+.ChatGlowInput_border__oFXdL,
+.ChatGlowInput_darkBorderBg__txXIW,
+.ChatGlowInput_glow__ydtYi {
+  height: 100%;
+  width: 100%;
+  min-height: 56px;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  filter: blur(3px);
+  pointer-events: none;
+}
+
+.ChatGlowInput_chatInput__fOblP {
+  position: relative;
+  z-index: 2;
+  background-color: #010201;
+  border: none;
+  width: 100%;
+  min-height: 56px;
+  border-radius: 10px;
+  color: white;
+  padding: 14px 56px 14px 52px;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.ChatGlowInput_chatInput__fOblP::-moz-placeholder {
+  color: #c0b9c0;
+}
+
+.ChatGlowInput_chatInput__fOblP::placeholder {
+  color: #c0b9c0;
+}
+
+.ChatGlowInput_chatInput__fOblP:focus {
+  outline: none;
+}
+
+.ChatGlowInput_main__d1Ubs:focus-within .ChatGlowInput_inputMask__m3TS3 {
+  display: none;
+}
+
+.ChatGlowInput_inputMask__m3TS3 {
+  pointer-events: none;
+  width: 100px;
+  height: 20px;
+  position: absolute;
+  background: linear-gradient(90deg, transparent, black);
+  top: 18px;
+  left: 52px;
+  z-index: 3;
+}
+
+.ChatGlowInput_pinkMask__yx6Z_ {
+  pointer-events: none;
+  width: 30px;
+  height: 20px;
+  position: absolute;
+  background: #cf30aa;
+  top: 10px;
+  left: 5px;
+  filter: blur(20px);
+  opacity: 0.8;
+  transition: all 2s;
+  z-index: 1;
+}
+
+.ChatGlowInput_wrapper__aJX1k:hover .ChatGlowInput_pinkMask__yx6Z_ {
+  opacity: 0;
+}
+
+.ChatGlowInput_white__H8jES {
+  filter: blur(2px);
+  border-radius: 10px;
+}
+
+.ChatGlowInput_white__H8jES::before {
+  content: '';
+  z-index: -2;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(83deg);
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background-repeat: no-repeat;
+  background-position: 0 0;
+  filter: brightness(1.4);
+  background-image: conic-gradient(
+    rgba(0, 0, 0, 0) 0%,
+    #a099d8,
+    rgba(0, 0, 0, 0) 8%,
+    rgba(0, 0, 0, 0) 50%,
+    #dfa2da,
+    rgba(0, 0, 0, 0) 58%
+  );
+  transition: all 2s;
+}
+
+.ChatGlowInput_border__oFXdL {
+  filter: blur(0.5px);
+  border-radius: 11px;
+}
+
+.ChatGlowInput_border__oFXdL::before {
+  content: '';
+  z-index: -2;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(70deg);
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  filter: brightness(1.3);
+  background-repeat: no-repeat;
+  background-position: 0 0;
+  background-image: conic-gradient(
+    #1c191c,
+    #402fb5 5%,
+    #1c191c 14%,
+    #1c191c 50%,
+    #cf30aa 60%,
+    #1c191c 64%
+  );
+  transition: all 2s;
+}
+
+.ChatGlowInput_darkBorderBg__txXIW::before {
+  content: '';
+  z-index: -2;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(82deg);
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background-repeat: no-repeat;
+  background-position: 0 0;
+  background-image: conic-gradient(
+    rgba(0, 0, 0, 0),
+    #18116a,
+    rgba(0, 0, 0, 0) 10%,
+    rgba(0, 0, 0, 0) 50%,
+    #6e1b60,
+    rgba(0, 0, 0, 0) 60%
+  );
+  transition: all 2s;
+}
+
+.ChatGlowInput_wrapper__aJX1k:hover .ChatGlowInput_darkBorderBg__txXIW::before {
+  transform: translate(-50%, -50%) rotate(-98deg);
+}
+
+.ChatGlowInput_wrapper__aJX1k:hover .ChatGlowInput_glow__ydtYi::before {
+  transform: translate(-50%, -50%) rotate(-120deg);
+}
+
+.ChatGlowInput_wrapper__aJX1k:hover .ChatGlowInput_white__H8jES::before {
+  transform: translate(-50%, -50%) rotate(-97deg);
+}
+
+.ChatGlowInput_wrapper__aJX1k:hover .ChatGlowInput_border__oFXdL::before {
+  transform: translate(-50%, -50%) rotate(-110deg);
+}
+
+.ChatGlowInput_main__d1Ubs:focus-within .ChatGlowInput_darkBorderBg__txXIW::before {
+  transform: translate(-50%, -50%) rotate(442deg);
+  transition: all 4s;
+}
+
+.ChatGlowInput_main__d1Ubs:focus-within .ChatGlowInput_glow__ydtYi::before {
+  transform: translate(-50%, -50%) rotate(420deg);
+  transition: all 4s;
+}
+
+.ChatGlowInput_main__d1Ubs:focus-within .ChatGlowInput_white__H8jES::before {
+  transform: translate(-50%, -50%) rotate(443deg);
+  transition: all 4s;
+}
+
+.ChatGlowInput_main__d1Ubs:focus-within .ChatGlowInput_border__oFXdL::before {
+  transform: translate(-50%, -50%) rotate(430deg);
+  transition: all 4s;
+}
+
+.ChatGlowInput_glow__ydtYi {
+  overflow: hidden;
+  filter: blur(30px);
+  opacity: 0.4;
+  min-height: 72px;
+}
+
+.ChatGlowInput_glow__ydtYi::before {
+  content: '';
+  z-index: -2;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(60deg);
+  position: absolute;
+  width: 999px;
+  height: 999px;
+  background-repeat: no-repeat;
+  background-position: 0 0;
+  background-image: conic-gradient(
+    #000,
+    #402fb5 5%,
+    #000 38%,
+    #000 50%,
+    #cf30aa 60%,
+    #000 87%
+  );
+  transition: all 2s;
+}
+
+.ChatGlowInput_searchIcon__jStq_ {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 4;
+  color: #a099d8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.ChatGlowInput_sendBtn__soR_F {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  width: 40px;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #161329, black, #1d1b4b);
+  border: 1px solid transparent;
+  color: white;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.ChatGlowInput_sendBtn__soR_F:hover:not(:disabled) {
+  filter: brightness(1.15);
+}
+
+.ChatGlowInput_sendBtn__soR_F:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.ChatGlowInput_filterBorder__w5a8_ {
+  height: 42px;
+  width: 40px;
+  position: absolute;
+  overflow: hidden;
+  top: 7px;
+  right: 7px;
+  border-radius: 10px;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.ChatGlowInput_filterBorder__w5a8_::before {
+  content: '';
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(90deg);
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background-repeat: no-repeat;
+  background-position: 0 0;
+  filter: brightness(1.35);
+  background-image: conic-gradient(
+    rgba(0, 0, 0, 0),
+    #3d3a4f,
+    rgba(0, 0, 0, 0) 50%,
+    rgba(0, 0, 0, 0) 50%,
+    #3d3a4f,
+    rgba(0, 0, 0, 0) 100%
+  );
+  animation: ChatGlowInput_rotate__M9qdq 4s linear infinite;
+}
+
+@keyframes ChatGlowInput_rotate__M9qdq {
+  100% {
+    transform: translate(-50%, -50%) rotate(450deg);
+  }
+}
+
+.ChatGlowInput_chatInput__fOblP:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/*!*******************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./src/components/CtaButton.module.css ***!
+  \*******************************************************************************************************************************************************************************************************************************************************************************/
+.CtaButton_cta__bTER6 {
+  display: inline-flex;
+  align-items: center;
+  padding: 11px 33px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+  background: #6225e6;
+  transition: 1s;
+  box-shadow: 6px 6px 0 black;
+  transform: skewX(-15deg);
+  border: none;
+  cursor: pointer;
+  line-height: 1.2;
+}
+
+.CtaButton_cta__bTER6:focus {
+  outline: none;
+}
+
+.CtaButton_cta__bTER6:hover:not(:disabled) {
+  transition: 0.5s;
+  box-shadow: 10px 10px 0 #fbc638;
+}
+
+.CtaButton_cta__bTER6:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.CtaButton_ctaSecondary__WdGJT {
+  background: #1f2937;
+}
+
+.CtaButton_ctaSecondary__WdGJT:hover:not(:disabled) {
+  background: #374151;
+}
+
+.CtaButton_ctaSm__jFZcl {
+  padding: 8px 20px;
+  font-size: 12px;
+  box-shadow: 4px 4px 0 black;
+}
+
+.CtaButton_ctaSm__jFZcl:hover:not(:disabled) {
+  box-shadow: 6px 6px 0 #fbc638;
+}
+
+.CtaButton_ctaLg__XvhcN {
+  padding: 14px 40px;
+  font-size: 18px;
+}
+
+.CtaButton_full__IjTEU {
+  width: 100%;
+  justify-content: center;
+}
+
+.CtaButton_second__jQnIN {
+  transition: 0.5s;
+  margin-right: 0;
+  width: 20px;
+  margin-left: 30px;
+  position: relative;
+  top: 12%;
+  display: inline-flex;
+  align-items: center;
+}
+
+.CtaButton_cta__bTER6:hover:not(:disabled) .CtaButton_second__jQnIN {
+  transition: 0.5s;
+  margin-right: 45px;
+}
+
+.CtaButton_span__CIWVW {
+  transform: skewX(15deg);
+}
+
+.CtaButton_one__X5_g0 {
+  transition: 0.4s;
+  transform: translateX(-60%);
+}
+
+.CtaButton_two__Ju2gb {
+  transition: 0.5s;
+  transform: translateX(-30%);
+}
+
+.CtaButton_three__RxhtG {
+  transition: 0.5s;
+}
+
+.CtaButton_cta__bTER6:hover:not(:disabled) .CtaButton_three__RxhtG {
+  animation: CtaButton_color_anim__brvlh 1s infinite 0.2s;
+}
+
+.CtaButton_cta__bTER6:hover:not(:disabled) .CtaButton_one__X5_g0 {
+  transform: translateX(0%);
+  animation: CtaButton_color_anim__brvlh 1s infinite 0.6s;
+}
+
+.CtaButton_cta__bTER6:hover:not(:disabled) .CtaButton_two__Ju2gb {
+  transform: translateX(0%);
+  animation: CtaButton_color_anim__brvlh 1s infinite 0.4s;
+}
+
+@keyframes CtaButton_color_anim__brvlh {
+  0% {
+    fill: white;
+  }
+
+  50% {
+    fill: #fbc638;
+  }
+
+  100% {
+    fill: white;
+  }
+}
+
+.CtaButton_arrows__WGBH5 {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  gap: 2px;
+}
+
+.CtaButton_arrow__ZYph2 {
+  width: 8px;
+  height: 12px;
+}
+
+.CtaButton_ctaSm__jFZcl .CtaButton_arrow__ZYph2 {
+  width: 6px;
+  height: 10px;
+}
+
+.CtaButton_ctaSm__jFZcl .CtaButton_second__jQnIN {
+  margin-left: 16px;
+  width: 16px;
+}
+
+.CtaButton_ctaSm__jFZcl:hover:not(:disabled) .CtaButton_second__jQnIN {
+  margin-right: 28px;
+}
+

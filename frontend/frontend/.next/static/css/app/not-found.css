@@ -1,0 +1,152 @@
+/*!*******************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./src/components/CtaButton.module.css ***!
+  \*******************************************************************************************************************************************************************************************************************************************************************************/
+.CtaButton_cta__bTER6 {
+  display: inline-flex;
+  align-items: center;
+  padding: 11px 33px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+  background: #6225e6;
+  transition: 1s;
+  box-shadow: 6px 6px 0 black;
+  transform: skewX(-15deg);
+  border: none;
+  cursor: pointer;
+  line-height: 1.2;
+}
+
+.CtaButton_cta__bTER6:focus {
+  outline: none;
+}
+
+.CtaButton_cta__bTER6:hover:not(:disabled) {
+  transition: 0.5s;
+  box-shadow: 10px 10px 0 #fbc638;
+}
+
+.CtaButton_cta__bTER6:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.CtaButton_ctaSecondary__WdGJT {
+  background: #1f2937;
+}
+
+.CtaButton_ctaSecondary__WdGJT:hover:not(:disabled) {
+  background: #374151;
+}
+
+.CtaButton_ctaSm__jFZcl {
+  padding: 8px 20px;
+  font-size: 12px;
+  box-shadow: 4px 4px 0 black;
+}
+
+.CtaButton_ctaSm__jFZcl:hover:not(:disabled) {
+  box-shadow: 6px 6px 0 #fbc638;
+}
+
+.CtaButton_ctaLg__XvhcN {
+  padding: 14px 40px;
+  font-size: 18px;
+}
+
+.CtaButton_full__IjTEU {
+  width: 100%;
+  justify-content: center;
+}
+
+.CtaButton_second__jQnIN {
+  transition: 0.5s;
+  margin-right: 0;
+  width: 20px;
+  margin-left: 30px;
+  position: relative;
+  top: 12%;
+  display: inline-flex;
+  align-items: center;
+}
+
+.CtaButton_cta__bTER6:hover:not(:disabled) .CtaButton_second__jQnIN {
+  transition: 0.5s;
+  margin-right: 45px;
+}
+
+.CtaButton_span__CIWVW {
+  transform: skewX(15deg);
+}
+
+.CtaButton_one__X5_g0 {
+  transition: 0.4s;
+  transform: translateX(-60%);
+}
+
+.CtaButton_two__Ju2gb {
+  transition: 0.5s;
+  transform: translateX(-30%);
+}
+
+.CtaButton_three__RxhtG {
+  transition: 0.5s;
+}
+
+.CtaButton_cta__bTER6:hover:not(:disabled) .CtaButton_three__RxhtG {
+  animation: CtaButton_color_anim__brvlh 1s infinite 0.2s;
+}
+
+.CtaButton_cta__bTER6:hover:not(:disabled) .CtaButton_one__X5_g0 {
+  transform: translateX(0%);
+  animation: CtaButton_color_anim__brvlh 1s infinite 0.6s;
+}
+
+.CtaButton_cta__bTER6:hover:not(:disabled) .CtaButton_two__Ju2gb {
+  transform: translateX(0%);
+  animation: CtaButton_color_anim__brvlh 1s infinite 0.4s;
+}
+
+@keyframes CtaButton_color_anim__brvlh {
+  0% {
+    fill: white;
+  }
+
+  50% {
+    fill: #fbc638;
+  }
+
+  100% {
+    fill: white;
+  }
+}
+
+.CtaButton_arrows__WGBH5 {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  gap: 2px;
+}
+
+.CtaButton_arrow__ZYph2 {
+  width: 8px;
+  height: 12px;
+}
+
+.CtaButton_ctaSm__jFZcl .CtaButton_arrow__ZYph2 {
+  width: 6px;
+  height: 10px;
+}
+
+.CtaButton_ctaSm__jFZcl .CtaButton_second__jQnIN {
+  margin-left: 16px;
+  width: 16px;
+}
+
+.CtaButton_ctaSm__jFZcl:hover:not(:disabled) .CtaButton_second__jQnIN {
+  margin-right: 28px;
+}
+

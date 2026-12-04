@@ -1,0 +1,5 @@
+{
+  "files.associations": {
+    "**/node_modules/openai/src/tsconfig.json": "jsonc"
+  }
+}
